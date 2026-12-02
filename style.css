@@ -198,3 +198,13 @@ footer p { margin: 0; }
   .profiles { grid-template-columns: 1fr; }
   footer { flex-direction: column; }
 }
+
+/* Subtítulos internos */
+.section h3.subhead {
+  font-family: var(--sans); font-size: 13px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 1px; color: var(--accent);
+  margin: 40px 0 8px;
+}
+#producao > h3.subhead:first-of-type { margin-top: 8px; }
+.band .timeline li { border-top-color: #d9e1e9; }
+.pubs + .section-lead { margin-top: 28px; }
